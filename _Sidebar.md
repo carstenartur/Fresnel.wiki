@@ -1,37 +1,37 @@
-# Navigation
+# Fresnel Wiki
 
 ## 🚀 Einstieg
-- Home
-- Getting Started
+- [[Home]]
+- [[Getting Started]]
 
 ## 🧠 Grundlagen
-- Core Concepts
-- Mathematical Foundations
+- [[Core Concepts]]
+- [[Mathematical Foundations]]
 
 ## ⚙️ Kernsystem
-- Core Functions
-- Rendering Pipeline
-- Sun Model
+- [[Core Functions]]
+- [[Rendering Pipeline]]
+- [[Sun Model]]
 
 ## 🧩 Erweiterungen
-- Hexagonal Cells
-- Sub Pattern System
-- Image Projection
+- [[Hexagonal Cells]]
+- [[Sub Pattern System]]
+- [[Image Projection]]
 
 ## 🖨️ Ausgabe
-- Print & Output
-- Materials
-- Diffusion Layer
+- [[Print & Output]]
+- [[Materials]]
+- [[Diffusion Layer]]
 
 ## 🏗️ Software
-- Software Architecture
-- Batch Processing
-- Data Model
+- [[Software Architecture]]
+- [[Batch Processing]]
+- [[Data Model]]
 
 ## 🧪 Qualität
-- Simulation
-- Testing
-- Limitations
+- [[Simulation]]
+- [[Testing]]
+- [[Limitations]]
 
 ## 📍 Projekt
-- Roadmap
+- [[Roadmap]]
