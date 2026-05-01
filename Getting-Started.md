@@ -1,4 +1,3 @@
-# Getting Started
 
 ## Voraussetzungen
 - Java / Spring Boot
