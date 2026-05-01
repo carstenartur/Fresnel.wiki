@@ -1,0 +1,5 @@
+
+- Druckauflösung
+- Sonnenbewegung
+- Streuung
+- Effizienzverlust
